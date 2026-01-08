@@ -1,7 +1,9 @@
 import { Link, Outlet } from 'umi';
 import styles from './index.less';
+import { print } from "tools-common-bobo"
 
 export default function Layout() {
+  console.log('print',print())
   return (
     <div className={styles.navs}>
       <ul>

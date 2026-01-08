@@ -9,6 +9,7 @@
     "start": "npm run dev"
   },
   "dependencies": {
+    "tools-common-bobo": "1.0.4",
     "umi": "^4.6.22"
   },
   "devDependencies": {
